@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 3 Werewolf Films | Under the Full Moon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="top">
+    <p class="site-name">Under the Full Moon</p>
+    <p class="tagline">Real werewolf history, legends, and some fictional movies</p>
+    <nav>
+      <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="lore.html">Real-Life Werewolf Lore</a></li>
+        <li><a href="films.html" aria-current="page">Top 3 Werewolf Films</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Top 3 Werewolf Films</h1>
+
+    <!-- Grid section -->
+    <section class="content-section">
+      <h2>The List</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Dog Soldiers (2002)</h3>
+          <p>A squad of British soldiers on a training exercise in the Scottish Highlands end up trapped in a farmhouse surrounded by werewolves. It's basically a siege movie, and the practical effects still hold up.</p>
+        </article>
+        <article class="card">
+          <h3>Ginger Snaps (2000)</h3>
+          <p>A Canadian film about two teen sisters, Ginger and Brigitte, whose lives fall apart after Ginger gets bitten. It uses the transformation as a metaphor for growing up, which makes it creepier than a straight monster movie.</p>
+        </article>
+        <article class="card">
+          <h3>Bad Moon (1996)</h3>
+          <p>After getting attacked on an expedition in Nepal, a man parks his trailer on his sister's property to stay near her and her son. The family dog, Thor, is the only one who senses something is wrong. Watching the dog figure it out first is what makes this one stick with me.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Poster images with alt text & responsive sizing (see .poster img in CSS) -->
+
+<!-- <picture>: small and large versions of each poster
+Phones (700px and under) load the _small file. Wider screens load the large file.
+File sizes (original -> resized):
+  Ginger Snaps:  ginger_snaps.jpg   960 x 1440   ->  ginger_snaps_small.jpg   400 x 600
+  Dog Soldiers:  dogsoldiers.jpg    400 x 600    ->  dogsoldiers_small.jpg    260 x 390
+  Bad Moon:      Bad_Moon_1996.jpg  400 x 600    ->  Bad_Moon_1996_small.jpg  260 x 390
+-->
+
+<!-- UX TARGET | WAI Alt Text | Sev 2 |
+Finding: No alt text originally.
+Evidence: (before) alt=""
+Plan: Describe what is actually on each poster.
+Why: Meaningful images.
+Test: Disable image -> test if alt text appears.
+After: alt describes the image, caption gives the title.
+-->
+    <section class="content-section">
+      <h2>The Posters</h2>
+      <div class="card-grid">
+        <figure class="poster">
+          <picture>
+            <source media="(min-width: 701px)" srcset="images/dogsoldiers.jpg">
+            <img src="images/dogsoldiers_small.jpg" alt="Movie poster of a gray werewolf with glowing red eyes, with more wolf heads in the dark behind it">
+          </picture>
+          <figcaption>Dog Soldiers (2002)</figcaption>
+        </figure>
+        <figure class="poster">
+          <picture>
+            <source media="(min-width: 701px)" srcset="images/ginger_snaps.jpg">
+            <img src="images/ginger_snaps_small.jpg" alt="Movie poster of two teenage sisters standing in front of a full moon with a snarling werewolf face in it">
+          </picture>
+          <figcaption>Ginger Snaps (2000)</figcaption>
+        </figure>
+        <figure class="poster">
+          <picture>
+            <source media="(min-width: 701px)" srcset="images/Bad_Moon_1996.jpg">
+            <img src="images/Bad_Moon_1996_small.jpg" alt="Movie poster of a blue-lit werewolf with its mouth open under a full moon, with the tagline Half man. Half wolf. Total terror.">
+          </picture>
+          <figcaption>Bad Moon (1996)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Movie Rules vs. Old Folklore</h2>
+      <p>Movies gave us most of the "rules" people think are part of the legend. Universal's <cite>The Wolf Man</cite> (1941) made silver and the bite curse famous, and the full moon became a standard part of the transformation after that. In older folklore, werewolves were usually people who chose to transform, which is honestly scarier.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="moon-phases" aria-hidden="true">&#127761; &#127762; &#127763; &#127764; &#127765; &#127766; &#127767; &#127768; &#127761;</p>     <!-- AI was used for this Emoji idea -->
+    <p class="footer-warning">No werewolves were harmed in the making of this site.</p>
+    <p><a href="#top">Back to the top, before the moon rises</a></p>
+  </footer>
+
+</body>
+</html>

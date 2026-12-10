@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Makes the page fit phone and desktop -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Text shown on the browser tab -->
+  <title>Counting Sheep</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <!-- Main heading -->
+    <h1 id="title">Counting Sheep</h1>
+    <p class="tagline">Count them down and drift off.</p>
+  </header>
+
+  <main>
+    <!-- Box with the buttons and the message -->
+    <section class="card">
+      <!-- Button 1 counts down a sheep, Button 2 starts over -->
+      <div class="buttons">
+        <button id="action1">Try It!</button>
+        <button id="action2" class="secondary">Reset</button>
+      </div>
+
+      <!-- Message that appears when a button is clicked -->
+      <p id="message" class="message">Ready</p>
+    </section>
+
+    <!-- Box that shows how many sheep are left -->
+    <section class="card stats">
+      <h2>Sheep Left</h2>
+      <p id="count" class="count">20</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Counting Sheep &#127769;</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

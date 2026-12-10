@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Scary snarling werewolf head icon">
+  <title>Scary Werewolf Head</title>
+  <g stroke="#10101a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tall pointed ears and wild silhouette -->
+    <path fill="#353c4a" d="M59 62 24 13 30 77 13 81 30 103 18 117 37 130 27 145 49 153 42 169 70 165 83 183 100 192 117 183 130 165 158 169 151 153 173 145 163 130 182 117 170 103 187 81 170 77 176 13 141 62 125 46 111 52 100 38 89 52 75 46Z"/>
+    <path fill="#7b8290" stroke-width="3.5" d="M56 77 36 33 40 84 53 99Z M144 77 164 33 160 84 147 99Z"/>
+    <path fill="#b84b50" stroke-width="0" d="M45 78 40 49 55 84Z M155 78 160 49 145 84Z"/>
+    <!-- Face, with ragged tufts -->
+    <path fill="#535e6e" d="M58 63 70 57 84 66 100 53 116 66 130 57 142 63 153 91 145 116 151 129 132 137 130 158 112 174 100 180 88 174 70 158 68 137 49 129 55 116 47 91Z"/>
+    <path fill="#88919d" stroke="none" d="M100 58 86 81 89 107 100 119 111 107 114 81ZM59 91 73 101 69 119 57 111ZM141 91 127 101 131 119 143 111Z"/>
+    <!-- Frown ridge, angry eye sockets -->
+    <path fill="#20242e" d="M52 91 65 81 89 91 94 104 78 116 61 109Z M148 91 135 81 111 91 106 104 122 116 139 109Z"/>
+    <path fill="#f55042" stroke="#141720" stroke-width="3" d="M61 96 85 99 76 107 66 105Z M139 96 115 99 124 107 134 105Z"/>
+    <path stroke="#fff1ba" stroke-width="2" d="m75 99-2 6 m52-6 2 6"/>
+    <path fill="none" stroke="#11151c" stroke-width="6" d="M53 87 77 84 92 95 M147 87 123 84 108 95"/>
+    <path fill="none" stroke="#222632" stroke-width="3" d="m77 69 13 15 M123 69l-13 15 M100 70v20"/>
+    <!-- Raised muzzle cheeks -->
+    <path fill="#a2a9b2" d="M55 119 78 108 100 122 122 108 145 119 133 143 118 147 100 142 82 147 67 143Z"/>
+    <path fill="#454d5a" stroke-width="3" d="M77 120 89 112 100 120 111 112 123 120 116 136 100 139 84 136Z"/>
+    <path fill="#161821" d="M83 121 Q100 114 117 121 L109 132 100 135 91 132Z"/>
+    <path fill="none" stroke="#161821" stroke-width="3.5" d="M100 134v10m0 0-9 5m9-5 9 5"/>
+    <!-- Open snarling mouth -->
+    <path fill="#17121b" stroke-width="4" d="M63 139 Q79 153 100 151 Q121 153 137 139 L131 165 Q115 184 100 188 Q85 184 69 165Z"/>
+    <path fill="#ad384b" stroke="none" d="M78 172 Q100 160 122 172 Q112 183 100 185 Q88 183 78 172Z"/>
+    <!-- Upper fangs and bottom teeth -->
+    <path fill="#fff1d6" stroke="#181821" stroke-width="2.5" d="M69 143 76 151 81 169 87 152 94 155 100 165 106 155 113 152 119 169 124 151 131 143 120 148 111 145 100 149 89 145 80 148Z"/>
+    <path fill="#fff1d6" stroke="#181821" stroke-width="2" d="m82 176 4-9 7 12 7-6 7 6 7-12 4 9-11 7-7 2-7-2Z"/>
+    <path fill="none" stroke="#252a36" stroke-width="3" d="m54 130 12 2m80-2-12 2M71 161l-9 4m67-4 9 4"/>
+    <!-- Light fur facets -->
+    <path fill="#a0a8b3" stroke="none" d="m52 69-5-14 13 12 9-2-7 8Zm96 0 5-14-13 12-9-2 7 8ZM45 116l-10 1 13 10-3 9 15-8Zm110 0 10 1-13 10 3 9-15-8Z"/>
+  </g>
+</svg>

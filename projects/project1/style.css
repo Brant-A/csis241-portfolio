@@ -1,0 +1,165 @@
+body {
+    background-color: #f3f0e8;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #cfdccf;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    color: #35704d;
+    font-size: 60px;
+    margin: 10px;
+}
+
+/* UX TARGET | Visibility | Sev 1 |
+Finding: Section headings could stand out more.
+Evidence: Headings have no custom bottom spacing.
+Plan: Add space below the headings.
+Why: Makes sections easier to scan.
+Test: Compare spacing below headings.
+Baseline: Headings use default bottom spacing.
+After: Headings have 25px of bottom spacing.
+*/
+
+h2 {
+    color: #365c45;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+nav {
+    background-color: #35704d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    font-size: 20px;
+    margin: 0 60px;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+img {
+    width: 250px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Class and ID */
+
+.maintenance-card {
+    background-color: #edf3ed;
+    border: 2px solid #35704d;
+    margin: 10px;
+    padding: 15px;
+}
+
+#seasonal {
+    text-align: center;
+}
+
+.season-card {
+    display: inline-block;
+    border-radius: 25px;
+    width: 42%;
+    vertical-align: top;
+    background-color: #edf3ed;
+    border: 2px solid #35704d;
+    border-radius: 15px;
+    margin: 10px;
+    padding: 15px;
+    position: relative;
+    text-align: left;
+}
+
+.season-image {
+    width: 100px;
+    position: absolute;
+    right: 20px;
+    top: 55px;
+}
+
+/* UX TARGET | Flexibility | Sev 3 |
+Evidence: Seasonal cards become too narrow on small screens. |
+Plan: Use media to stack the cards vertically. |
+Why: Gives the text more room and makes tasks easier to read. |
+Test/check: View seasonal cards at a 390px browser width. |
+Baseline: Cards are about 147px wide and text wraps a lot.|
+After: Cards are 270px wide and stack in one column. |
+*/
+
+@media (max-width: 900px) {
+    .season-card {
+        display: block;
+        width: auto;
+    }
+
+    .season-image {
+        position: static;
+    }
+}
+
+
+/* UX TARGET | Consistency | Sev 1 |
+Finding: Table borders look separated.
+Evidence: The table does not use border-collapse.
+Plan: Collapse the table borders.
+Why: Makes the table look cleaner.
+Test: Look at the table borders before and after.
+Baseline: Table borders have spacing between them.
+After: Table borders joined together.
+*/
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #365c45;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+td {
+    text-align: left;
+}
+
+th,
+td {
+    border: 2px solid #365c45;
+    padding: 8px;
+}
+
+footer {
+    background-color: #365c45;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}

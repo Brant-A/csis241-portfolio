@@ -1,0 +1,118 @@
+/* Makes padding and borders inside each box's size */
+* {
+  box-sizing: border-box;
+}
+
+/* Whole page: dark night sky background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8e6f5;
+  background: linear-gradient(180deg, #0b1026 0%, #1c1f4a 60%, #3a2f6b 100%);
+}
+
+/* Top section: centered with space around it */
+header {
+  text-align: center;
+  padding: 2.5rem 1rem 1rem;
+}
+
+/* Main heading: gold, slight glow */
+h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  letter-spacing: 2px;
+  color: #f4e9c1;
+  text-shadow: 0 0 12px rgba(244, 233, 193, 0.5);     /* Glow */
+}
+
+/* Text under the heading */
+.tagline {
+  margin-top: 0.4rem;
+  font-style: italic;
+  color: #b8b3e0;
+}
+
+/* Keeps the content in the middle and not too wide */
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Boxes with rounded corners */
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Puts the buttons side by side */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Both buttons: rounded, gold, and clickable */
+button {
+  padding: 0.65rem 1.3rem;
+  border: none;
+  border-radius: 8px;
+  background: #f4e9c1;
+  color: #1c1f4a;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Buttons get lighter color when you hover over them */
+button:hover {
+  background: #fff6d6;
+}
+
+/* Second button: outline style so it looks different */
+button.secondary {
+  background: transparent;
+  color: #f4e9c1;
+  border: 1px solid #f4e9c1;
+}
+
+/* Second button hover: lighter gold */
+button.secondary:hover {
+  background: rgba(244, 233, 193, 0.15);
+}
+
+/* Text under the buttons */
+.message {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #b8b3e0;
+}
+
+/* Heading inside the second box */
+.stats h2 {
+  margin-top: 0;
+  color: #f4e9c1;
+}
+
+/* Sheep count: big and easy to see */
+.count {
+  font-size: 3rem;
+  margin: 0.5rem 0 0;
+  color: #f4e9c1;
+}
+
+/* Footer: Small and lighter */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #8f8abf;
+}

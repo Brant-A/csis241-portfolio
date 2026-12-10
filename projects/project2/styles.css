@@ -1,0 +1,230 @@
+/* --- Colors ---
+   Night background: #10141c
+   Card background:  #1b2230
+   Moonlight accent: #e8d9a8
+   Body text:        #e4e1d8
+   Blood red accent: #8b1e1e (borders/lines)
+*/
+
+/* --- Base --- */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #e4e1d8;
+  background-color: #10141c;
+}
+
+/* --- Header + navigation --- */
+header {
+  background-color: #0a0d13;
+  text-align: center;
+  padding: 1.5rem 5% 0;
+  border-bottom: 3px solid #8b1e1e;
+}
+
+.site-name {
+  margin: 0 0 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.25rem;
+  letter-spacing: 2px;
+  color: #e8d9a8;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 0;
+  display: flex;
+  flex-wrap: wrap;          /* links wrap on phone screens */
+  justify-content: center;
+  gap: 0.5rem 2.5rem;
+}
+
+nav a {
+  color: #e8d9a8;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.25rem 0;
+}
+
+/* --- Main content --- */
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;           /* centers main once it hits max width */
+  padding: 2rem 0;
+}
+
+/* Links inside the page content */
+main a {
+  color: #e8d9a8;
+}
+
+/* --- Headings --- */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8d9a8;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 2.25rem;
+  text-align: center;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  border-bottom: 2px solid #8b1e1e;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+/* --- Reused class --- */
+.content-section {
+  background-color: #1b2230;
+  border: 1px solid #2c3647;
+  border-radius: 8px;
+  padding: 1rem 1.5rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Grid section --- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  background-color: #10141c;
+  border: 2px solid #8b1e1e;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* --- Movie posters --- */
+.poster {
+  margin: 0;
+  text-align: center;
+}
+
+.poster img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #8b1e1e;
+  border-radius: 6px;
+}
+
+/* UX TARGET | Testing fix (1200px) | Sev 1 |
+Finding: The Bad Moon poster was smaller than the other two.
+Evidence: At 1200px it was 263px wide and the others were 310px. The file is only 259px wide.
+Plan: Make posters in the grid fill their column.
+Why: The 3 posters line up evenly.
+Test: View films.html at 1200px and compare poster widths.
+After: 310px / 310px / 310px.
+*/
+.card-grid .poster img {
+  width: 100%;
+}
+
+.poster figcaption {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #b9b5aa;
+}
+
+/* --- SVG full moon & werewolf --- */
+.moon-svg {
+  display: block;
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+/* UX TARGET | Visibility | Sev 2 |
+Finding: The nav looked the same on every page.
+Evidence: Nothing in the menu showed which page I was on.
+Plan: Mark the current page with aria-current="page" and underline it.
+Why: Visitors can tell where they are without reading the h1.
+Test: Open each page and look at the nav.
+After: The current page has a gold underline
+*/
+nav a[aria-current="page"] {
+  border-bottom: 3px solid #e8d9a8;
+}
+
+/* --- Hover + keyboard focus (all links on all 3 pages) ---
+All links are normal <a href> tags, so Tab and Enter already work.
+Dark backgrounds made the browser's default focus ring hard to see,
+so this gives every link a thick gold outline when tabbed to. */
+
+footer a {
+  color: #e8d9a8;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid #e8d9a8;
+  outline-offset: 3px;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #0a0d13;
+  border-top: 3px solid #8b1e1e;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #b9b5aa;
+}
+
+/* --- Media query --- */
+@media (max-width: 700px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-name {
+    font-size: 1.75rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  /* Posters stacked 1 per row would be huge on phones, so cap their width */
+  .poster img {
+    max-width: 260px;
+    width: 100%;
+  }
+}
+/* ===== TESTING: all 3 pages at 375px, 768px, 1200px =====
+Links:    All 3 nav links + "Back to the top" work on every page.
+Grid:     3 columns at 768px and 1200px. Switches to 1 column at 375px.
+Images:   All posters load. No stretching (height: auto).
+<picture>: 375px loads ginger_snaps_small.jpg. 768px and 1200px load ginger_snaps.jpg.
+SVG:      Full moon stays 160px wide and centered at every size.
+Keyboard: Tab reaches every link in order, each gets a gold outline, Enter opens it.
+Issues:   Bad Moon poster was narrower at 1200px (see Testing fix above).
+*/
