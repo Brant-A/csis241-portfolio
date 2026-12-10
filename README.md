@@ -30,3 +30,7 @@ My web design work from CSIS 241 (Web Design and Development) - Fall 2026.
 
 - All three examples are my own solo work.
 - Lab 11 started from the class starter code (Feature E: Showtime countdown).
+
+## Testing
+
+- Filter tested: All, Labs, Projects, Favorites.
