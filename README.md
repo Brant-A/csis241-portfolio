@@ -1,6 +1,8 @@
 # CSIS 241 Portfolio
 
-My web work from CSIS 241 (Web Design and Development), Fall 2026.
+My web design work from CSIS 241 (Web Design and Development) - Fall 2026.
+
+**Live site:** https://brant-a.github.io/csis241-portfolio/
 
 ## Working examples
 
