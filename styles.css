@@ -1,0 +1,83 @@
+/* ===== Style Sheet ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.5 Arial, sans-serif;
+  color: #e6e6e6;
+  background: #121212;
+}
+
+/* Keeps the content in the middle */
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 24px;
+}
+
+/* Cards stack in one column */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #444;
+  border-radius: 12px;
+  background: #1e1e1e;
+}
+
+/* Preview picture fills the card */
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+a {
+  color: #8ab4f8;
+}
+
+a:hover {
+  color: #c3d7fb;
+}
+
+/* Filter buttons in a row, wrap on small screens */
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  background: #2a2a2a;
+  color: #e6e6e6;
+  border: 1px solid #555;
+  border-radius: 6px;
+}
+
+/* Buttons get lighter when you hover over them */
+button:hover {
+  background: #3a3a3a;
+}
+
+/* Tab outline: light blue */
+:focus-visible {
+  outline: 3px solid #8ab4f8;
+  outline-offset: 2px;
+}
+
+/* Hides cards the filters turn off */
+[hidden] {
+  display: none !important;
+}

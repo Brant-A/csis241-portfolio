@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My CSIS 241 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>My Web Portfolio</h1>
+  <p>Things I made and improved this semester.</p>
+  
+  <!-- Filter buttons: each one shows a different group of cards -->
+  <nav class="filters" aria-label="Portfolio filters">
+    <button type="button" data-button-filter="all">All</button>
+    <button type="button" data-button-filter="labs">Labs</button>
+    <button type="button" data-button-filter="projects">Projects</button>
+    <button type="button" data-button-filter="favorites">Favorites</button>
+  </nav>
+  <section class="cards">
+    <article class="card" data-type="projects" data-favorite="true">
+      <img src="images/project2.jpg" alt="Preview of the werewolf site homepage, Under the Full Moon">
+      <h2>Project 2: Werewolf Site</h2><p>A 3-page responsive site about werewolf lore and my top werewolf movies.</p>
+      <a href="projects/project2/main.html">View site</a>
+    </article>
+    <article class="card" data-type="labs" data-favorite="false">
+      <img src="images/lab11.jpg" alt="Preview of the Counting Sheep page with Try It and Reset buttons">
+      <h2>Lab 11: Counting Sheep</h2><p>A sheep countdown for falling asleep, built with JavaScript and the DOM.</p>
+      <a href="labs/lab11/index.html">View lab</a>
+    </article>
+    <article class="card" data-type="projects" data-favorite="false">
+      <img src="images/project1.jpg" alt="Preview of the Homeowner Maintenance site homepage">
+      <h2>Project 1: Home Maintenance</h2><p>A seasonal and monthly home maintenance schedule.</p>
+      <a href="projects/project1/index.html">View site</a>
+    </article>
+  </section>
+</main>
+</body>
+</html>
